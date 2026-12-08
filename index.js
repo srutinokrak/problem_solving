@@ -39,7 +39,7 @@ function celciusToFahrenheit(celsius) {
   return fahrenheit;
 }
 console.log(celciusToFahrenheit(0)); // 32
-console.log(celciusToFahrenheit(100)); // 212
+console.log(celciusToFahrenheit(100)); 
 
 function positiveOrNegativeorzero(n) {
          if(n>0){
