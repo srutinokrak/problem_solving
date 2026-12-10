@@ -30,7 +30,7 @@ function largest(a, b, c) {
 }
 
 
-console.log(largest(4, 7, 2)); // 7
+console.log(largest(4, 7, 2))
 
 
 // p-5
