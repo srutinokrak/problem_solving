@@ -14,7 +14,7 @@ function isEven(num){
     return false
 }
 console.log(isEven(4)) // true;
-console.log(isEven(5)) // false;
+console.log(isEven(5)) 
 
 
 function largest(a, b, c) {
